@@ -5,8 +5,8 @@
 	"description": "Control and monitor Powersoft amplifiers via network",
 	"version": "1.0.1",
 	"license": "MIT",
-	"repository": "git+https://github.com/bitfocus/companion-module-powersoft-amplifier.git",
-	"bugs": "https://github.com/bitfocus/companion-module-powersoft-amplifier/issues",
+	"repository": "git+https://github.com/bitfocus/companion-module-powersoft-amplifiers.git",
+	"bugs": "https://github.com/bitfocus/companion-module-powersoft-amplifiers/issues",
 	"maintainers": [
 		{
 			"name": "dewiweb",

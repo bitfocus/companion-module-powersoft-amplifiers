@@ -20,7 +20,7 @@
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/bitfocus/companion-module-powersoft-amplifier.git"
+		"url": "git+https://github.com/bitfocus/companion-module-powersoft-amplifiers.git"
 	},
 	"engines": {
 		"node": "^22.14",
